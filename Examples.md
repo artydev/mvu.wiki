@@ -1,5 +1,7 @@
 ## List of MVU examples
 
+You can copy an paste any of the following examples here : [https//flems.io](https://flems.io/#0=N4IgzgpgNhDGAuEAmIBcIB0ALeBbKIAvkA)
+
 * [liste_random_users_part1.html](https://github.com/artydev/mvu/blob/main/examples/liste_random_users_part1.html)
 
 * [liste_random_users_part2.html](https://github.com/artydev/mvu/blob/main/examples/liste_random_users_part2.html)
