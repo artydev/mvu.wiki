@@ -1,4 +1,4 @@
-## List of MVU examples
+## MVU Examples
 
 You can copy an paste any of the following examples here : [https//flems.io](https://flems.io/#0=N4IgzgpgNhDGAuEAmIBcIB0ALeBbKIAvkA)
 
